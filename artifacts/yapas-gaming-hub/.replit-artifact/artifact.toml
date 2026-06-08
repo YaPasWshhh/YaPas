@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Yapas Gaming Hub"
+version = "1.0.0"
+id = "artifacts/yapas-gaming-hub"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 18335
+
+[services.development]
+run = "pnpm --filter @workspace/yapas-gaming-hub run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/yapas-gaming-hub", "run", "build" ]
+publicDir = "artifacts/yapas-gaming-hub/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "18335"
+BASE_PATH = "/"

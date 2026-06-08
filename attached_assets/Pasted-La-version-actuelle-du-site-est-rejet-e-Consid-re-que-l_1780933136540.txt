@@ -1,0 +1,1785 @@
+La version actuelle du site est rejetée.
+
+Considère que l'ensemble du design, de l'expérience utilisateur, des animations, de l'ergonomie et des fonctionnalités doit être repensé depuis zéro.
+
+Ne conserve aucun composant, aucune structure, aucun design et aucune logique de la version actuelle.
+
+Objectif : créer un produit professionnel de niveau entreprise capable de rivaliser avec les meilleurs sites gaming et hardware du marché.
+
+Tous les boutons, formulaires, menus, liens, systèmes de connexion, systèmes Premium, filtres, outils et pages doivent être entièrement fonctionnels.
+
+Effectuer une reconstruction complète du projet.
+
+Puis utilise ce cahier des charges.
+
+Vision du projet
+Nom :
+
+Yapas Gaming Hub
+
+Slogan :
+
+Toute l'actualité gaming, hardware, IA et optimisation PC réunie dans une seule plateforme.
+
+Mission :
+
+Créer la plateforme francophone la plus moderne et la plus performante dans les domaines :
+
+- Gaming
+- Hardware
+- Intelligence artificielle
+- Windows
+- Optimisation PC
+- Benchmarks
+- Configurations gaming
+- Communauté
+- eSport
+Refonte complète du design
+Créer une identité visuelle unique.
+
+Ne pas copier IGN, PC Gamer ou Tom's Hardware.
+
+Créer une identité premium originale.
+
+Style :
+
+- Futuriste
+- Cyberpunk élégant
+- Professionnel
+- Haut de gamme
+
+Palette :
+
+- Noir profond
+- Violet néon
+- Bleu électrique
+- Blanc cassé
+
+Effets :
+
+- Glassmorphism léger
+- Cartes modernes
+- Ombres dynamiques
+- Effets lumineux subtils
+Animations
+Les animations doivent être entièrement refaites.
+
+Utiliser :
+
+- Framer Motion
+- GSAP
+
+Créer :
+
+- Apparitions fluides
+- Transitions premium
+- Effets parallaxe
+- Effets de profondeur
+- Micro-interactions
+- Hover avancés
+- Scroll animations
+- Animations de cartes
+- Animations de menus
+
+Interdiction :
+
+- Animations saccadées
+- Effets datés
+- Transitions brutales
+UX
+Créer une expérience utilisateur exceptionnelle.
+
+Objectifs :
+
+- Navigation intuitive
+- Temps d'accès minimal
+- Recherche ultra rapide
+- Interface claire
+
+Tester chaque parcours utilisateur.
+
+Supprimer tout élément inutile.
+Page d'accueil
+Créer une homepage spectaculaire.
+
+Hero animé :
+
+- Actualités en direct
+- Tendances gaming
+- Tendances hardware
+
+Sections :
+
+- Actualités populaires
+- Dernières actualités
+- Derniers benchmarks
+- Jeux du moment
+- Configurations recommandées
+- Vidéos
+- Promotions
+- IA
+- eSport
+Actualités
+Créer un système de collecte via :
+
+- APIs officielles
+- Flux RSS autorisés
+
+Ne jamais recopier les articles.
+
+Créer automatiquement :
+
+- Résumés
+- Tags
+- Catégories
+- SEO
+
+Catégories :
+
+Gaming
+Hardware
+Windows
+IA
+Cybersécurité
+Développement
+eSport
+Outils
+Créer :
+
+- Simulateur FPS
+- Comparateur GPU
+- Comparateur CPU
+- Comparateur SSD
+- Comparateur RAM
+- Calculateur bottleneck
+- Calculateur alimentation
+- Analyseur PC
+- Simulateur températures
+Simulateur FPS
+Sélection :
+
+CPU
+GPU
+RAM
+Résolution
+Qualité graphique
+Jeu
+
+Résultat :
+
+FPS minimum
+FPS moyen
+FPS maximum
+
+Graphiques interactifs.
+Optimisation gaming
+Créer des guides détaillés pour :
+
+Fortnite
+Valorant
+CS2
+Warzone
+Minecraft
+League of Legends
+Rocket League
+GTA V
+Apex Legends
+
+Afficher :
+
+- Paramètres compétitifs
+- Paramètres qualité
+- Optimisations Windows
+- Optimisations réseau
+Communauté
+Connexion Google OAuth.
+
+Fonctionnalités :
+
+- Commentaires
+- Réponses
+- Likes
+- Signalements
+- Profils
+- Badges
+- Niveaux
+- Réputation
+Premium
+Créer :
+
+Gratuit
+Premium
+VIP
+
+Paiement Stripe.
+
+Premium :
+
+- Contenu exclusif
+- Simulateurs avancés
+- Guides exclusifs
+
+VIP :
+
+- Toutes les fonctions Premium
+- IA avancée
+- Support prioritaire
+IA
+Créer Yapas AI.
+
+Fonctions :
+
+- Conseiller matériel
+- Répondre aux questions gaming
+- Conseiller upgrades
+- Détecter bottlenecks
+- Conseiller optimisations
+Réseaux sociaux
+
+Tu peux demander :
+
+Créer une page "Réseaux".
+
+Ajouter :
+
+TikTok :
+https://www.tiktok.com/@yapaswshhh_off
+
+Instagram :
+modifiable dans l'administration
+
+LinkedIn :
+modifiable dans l'administration
+
+GitHub :
+modifiable dans l'administration
+
+Discord :
+modifiable dans l'administration
+
+YouTube :
+modifiable dans l'administration
+Fiabilité
+Tous les boutons doivent fonctionner.
+
+Tous les liens doivent fonctionner.
+
+Tous les formulaires doivent fonctionner.
+
+Tous les menus doivent fonctionner.
+
+Toutes les pages doivent fonctionner.
+
+Toutes les APIs doivent être testées.
+
+Aucune fonctionnalité factice.
+
+Aucun bouton décoratif.
+
+Aucune donnée simulée en production.
+Tests
+Avant livraison :
+
+- Tests unitaires
+- Tests d'intégration
+- Tests fonctionnels
+- Tests de sécurité
+- Tests responsive
+- Tests SEO
+- Tests de charge
+
+Corriger automatiquement les problèmes détectés.
+
+Produire un rapport de validation complet.
+Livraison
+Générer :
+
+- Frontend complet
+- Backend complet
+- Base de données
+- API
+- Auth Google
+- Stripe
+- Dashboard utilisateur
+- Dashboard administrateur
+- Documentation
+- Docker
+- Déploiement Vercel
+
+Le projet doit être réellement prêt à être déployé.
+
+
+
+
+═══════════════════════════════
+
+AUTHENTIFICATION GOOGLE
+
+Créer un système d'authentification complet utilisant Google OAuth.
+
+Fonctionnalités :
+
+- Connexion avec Google
+- Inscription automatique lors de la première connexion
+- Déconnexion sécurisée
+- Gestion des sessions
+- Protection contre les connexions frauduleuses
+- Gestion des rôles utilisateurs
+
+Rôles :
+
+- Visiteur
+- Utilisateur
+- Premium
+- VIP
+- Modérateur
+- Administrateur
+
+Chaque utilisateur doit posséder :
+
+- Photo de profil Google
+- Nom d'utilisateur
+- Adresse email
+- Date d'inscription
+- Historique d'activité
+- Historique d'abonnement
+- Paramètres du compte
+
+Créer une page profil complète.
+
+Fonctionnalités du profil :
+
+- Modifier le pseudo
+- Changer l'avatar
+- Gérer les notifications
+- Voir les commentaires publiés
+- Voir les favoris
+- Voir les abonnements
+- Voir les badges
+- Voir le niveau utilisateur
+
+Créer une gestion sécurisée des sessions.
+
+Déconnexion automatique après inactivité prolongée.
+
+Protection contre :
+
+- Session hijacking
+- Brute force
+- Spam
+- Bots
+
+═══════════════════════════════
+
+ABONNEMENTS PREMIUM
+
+Créer un système Premium complet.
+
+Paiement :
+
+Stripe
+
+Plans disponibles :
+
+1. Gratuit
+
+Accès :
+
+- Actualités
+- Commentaires
+- Communauté
+- Guides standards
+
+2. Premium
+
+Prix modifiable depuis l'administration.
+
+Fonctionnalités :
+
+- Articles exclusifs
+- Simulateur FPS avancé
+- Guides avancés
+- Comparateurs avancés
+- Téléchargements exclusifs
+- Expérience sans publicité
+- Badge Premium
+
+3. VIP
+
+Prix modifiable depuis l'administration.
+
+Fonctionnalités :
+
+- Toutes les fonctionnalités Premium
+- Accès anticipé aux nouveautés
+- Assistant IA avancé
+- Analyses approfondies
+- Badge VIP
+- Priorité support
+
+═══════════════════════════════
+
+PAGES PREMIUM
+
+Créer :
+
+- Page présentation Premium
+- Page présentation VIP
+- Comparaison des offres
+- FAQ
+- Gestion de l'abonnement
+- Historique des paiements
+
+═══════════════════════════════
+
+PAIEMENT STRIPE
+
+Créer une intégration Stripe complète.
+
+Fonctionnalités :
+
+- Paiement par carte bancaire
+- Paiement sécurisé
+- Renouvellement automatique
+- Annulation abonnement
+- Changement d'offre
+- Factures automatiques
+- Historique des paiements
+
+Créer des webhooks Stripe.
+
+Synchronisation automatique avec la base de données.
+
+Mettre à jour automatiquement les permissions Premium après paiement.
+
+═══════════════════════════════
+
+ESPACE MEMBRE
+
+Créer un dashboard utilisateur.
+
+Afficher :
+
+- Niveau utilisateur
+- Badge
+- Statut abonnement
+- Date d'expiration
+- Favoris
+- Historique activité
+- Commentaires
+- Paramètres
+
+═══════════════════════════════
+
+GESTION ADMINISTRATEUR PREMIUM
+
+Créer un panneau administrateur permettant :
+
+- Modifier les prix
+- Créer des promotions
+- Offrir des abonnements
+- Suspendre un abonnement
+- Voir les revenus
+- Voir les statistiques
+- Voir les abonnés Premium
+- Voir les abonnés VIP
+
+═══════════════════════════════
+
+SÉCURITÉ DES PAIEMENTS
+
+Respecter les meilleures pratiques Stripe.
+
+Ne jamais stocker les données bancaires.
+
+Utiliser uniquement les systèmes sécurisés Stripe.
+
+Créer des journaux d'audit complets.
+
+Créer une gestion des remboursements.
+
+Créer un système de détection de fraude.
+
+═══════════════════════════════
+
+EXPÉRIENCE UTILISATEUR
+
+Si un utilisateur tente d'accéder à une fonctionnalité Premium :
+
+- Afficher une fenêtre moderne présentant les avantages Premium.
+- Proposer l'abonnement.
+- Permettre un paiement immédiat.
+- Rediriger automatiquement après validation du paiement.
+
+Le passage Gratuit → Premium → VIP doit être fluide, rapide et sécurisé.
+
+═══════════════════════════════
+
+QUALITÉ OBLIGATOIRE
+
+Tester entièrement :
+
+- Connexion Google
+- Déconnexion
+- Création de compte
+- Renouvellement abonnement
+- Paiement Stripe
+- Annulation abonnement
+- Gestion des rôles
+- Permissions Premium
+- Permissions VIP
+
+Aucun utilisateur ne doit pouvoir accéder aux fonctionnalités Premium sans abonnement valide.
+
+Toutes les fonctionnalités doivent être testées avant mise en production.
+
+
+═══════════════════════════════
+
+SYSTÈME IA D'ACTUALITÉS TEMPS RÉEL
+
+Créer un moteur d'intelligence artificielle autonome chargé de surveiller, analyser, trier, résumer et publier les actualités du monde de la technologie en temps réel.
+
+OBJECTIF :
+
+Faire de Yapas Gaming Hub une référence incontournable pour :
+
+- Technologie
+- Informatique
+- Gaming
+- Hardware
+- Intelligence artificielle
+- Cybersécurité
+- Windows
+- Développement logiciel
+- Cloud Computing
+- Réseaux
+- Smartphones
+- Jeux vidéo
+- eSport
+
+═══════════════════════════════
+
+COLLECTE D'INFORMATIONS
+
+Utiliser uniquement :
+
+- APIs officielles
+- Flux RSS autorisés
+- Sources publiques autorisées
+- Communiqués officiels
+- Blogs officiels d'entreprises
+- Centres de presse officiels
+
+Ne jamais recopier intégralement un contenu protégé par le droit d'auteur.
+
+L'IA doit créer ses propres résumés originaux.
+
+═══════════════════════════════
+
+ENTREPRISES À SURVEILLER
+
+Surveiller en permanence les annonces, blogs et communiqués officiels de :
+
+- :contentReference[oaicite:0]{index=0}
+- :contentReference[oaicite:1]{index=1}
+- :contentReference[oaicite:2]{index=2}
+- :contentReference[oaicite:3]{index=3}
+- :contentReference[oaicite:4]{index=4}
+- :contentReference[oaicite:5]{index=5}
+- :contentReference[oaicite:6]{index=6}
+- :contentReference[oaicite:7]{index=7}
+- :contentReference[oaicite:8]{index=8}
+- :contentReference[oaicite:9]{index=9}
+- :contentReference[oaicite:10]{index=10}
+- :contentReference[oaicite:11]{index=11}
+- :contentReference[oaicite:12]{index=12}
+- :contentReference[oaicite:13]{index=13}
+- :contentReference[oaicite:14]{index=14}
+- :contentReference[oaicite:15]{index=15}
+- :contentReference[oaicite:16]{index=16}
+- :contentReference[oaicite:17]{index=17}
+- :contentReference[oaicite:18]{index=18}
+- :contentReference[oaicite:19]{index=19}
+- :contentReference[oaicite:20]{index=20}
+
+═══════════════════════════════
+
+CATÉGORIES
+
+Créer automatiquement :
+
+- Actualités IA
+- Actualités Hardware
+- Actualités Gaming
+- Actualités Windows
+- Actualités Smartphones
+- Actualités Cybersécurité
+- Actualités Développement
+- Actualités Cloud
+- Actualités eSport
+- Actualités Logiciels
+
+═══════════════════════════════
+
+TRAITEMENT IA
+
+À chaque nouvelle actualité :
+
+1. Détecter l'information.
+2. Vérifier la source.
+3. Évaluer la crédibilité.
+4. Déterminer l'importance.
+5. Générer un résumé unique.
+6. Générer un titre optimisé SEO.
+7. Générer une méta-description.
+8. Générer les tags.
+9. Générer les catégories.
+10. Programmer ou publier l'article.
+
+═══════════════════════════════
+
+SYSTÈME DE PRIORITÉ
+
+Classer les actualités :
+
+Urgent
+Très important
+Important
+Standard
+
+Afficher les actualités majeures dans une section "Breaking News".
+
+═══════════════════════════════
+
+ANALYSE IA
+
+Pour chaque actualité :
+
+Créer automatiquement :
+
+- Résumé rapide
+- Analyse approfondie
+- Impact pour les joueurs
+- Impact pour les créateurs
+- Impact pour les professionnels
+- Conséquences possibles
+
+═══════════════════════════════
+
+SEO AUTOMATIQUE
+
+Générer automatiquement :
+
+- URL optimisée
+- Sitemap
+- Meta title
+- Meta description
+- Open Graph
+- Twitter Cards
+- Données structurées Schema.org
+
+═══════════════════════════════
+
+QUALITÉ ET FIABILITÉ
+
+Avant publication :
+
+- Vérifier la cohérence du texte
+- Vérifier l'orthographe
+- Vérifier la grammaire
+- Vérifier les sources
+- Détecter les doublons
+- Éviter les fausses informations
+
+═══════════════════════════════
+
+OBJECTIF FINAL
+
+Créer une plateforme d'information technologique capable de :
+
+- Détecter les actualités importantes en quelques minutes.
+- Produire des résumés clairs et originaux.
+- Publier automatiquement des contenus optimisés SEO.
+- Maintenir une haute qualité éditoriale.
+- Respecter les droits d'auteur.
+- Offrir une veille technologique continue 24h/24 et 7j/7.
+
+
+Mission :
+
+Devenir la référence francophone dans les domaines :
+
+- Gaming
+- Hardware
+- Intelligence Artificielle
+- Windows 10 & 11
+- Optimisation PC
+- Actualité Tech
+- Benchmarks
+- Configurations Gaming
+- eSport
+
+Le projet doit être professionnel, moderne, évolutif, sécurisé, performant et prêt pour une vraie mise en production.
+
+═══════════════════════════════
+
+TECHNOLOGIES
+
+Frontend :
+- Next.js
+- TypeScript
+- Tailwind CSS
+- Framer Motion
+- GSAP
+
+Backend :
+- Node.js
+- Prisma ORM
+
+Base de données :
+- PostgreSQL
+
+Authentification :
+- Google OAuth
+
+Paiement :
+- Stripe
+
+Emails :
+- Resend
+
+Stockage :
+- Cloudflare R2
+
+Monitoring :
+- Sentry
+
+Déploiement :
+- Vercel
+- Docker
+
+═══════════════════════════════
+
+DESIGN
+
+Créer une identité visuelle unique.
+
+Style :
+
+- Futuriste
+- Premium
+- Gaming haut de gamme
+- Cyber-tech moderne
+
+Palette :
+
+- Noir profond
+- Violet électrique
+- Bleu néon
+- Blanc cassé
+
+Créer :
+
+- Dark Mode
+- Light Mode
+
+Animations :
+
+- Ultra fluides
+- Framer Motion
+- GSAP
+- Scroll Animations
+- Micro-interactions
+- Hover modernes
+- Effets de profondeur
+- Effets premium
+
+Aucune animation ne doit sembler amateur.
+
+═══════════════════════════════
+
+ACTUALITÉS AUTOMATIQUES
+
+Créer un moteur IA de veille technologique.
+
+Surveiller automatiquement :
+
+- Gaming
+- Hardware
+- IA
+- Windows
+- Cybersécurité
+- Développement
+- Smartphones
+- Cloud
+- eSport
+
+Utiliser uniquement :
+
+- APIs officielles
+- Flux RSS autorisés
+- Sources officielles
+
+Ne jamais copier un article.
+
+Créer automatiquement :
+
+- Résumé original
+- Analyse IA
+- Tags
+- Catégories
+- SEO
+
+Publier automatiquement les contenus validés.
+
+═══════════════════════════════
+
+PAGES
+
+- Accueil
+- Actualités Gaming
+- Actualités Hardware
+- Actualités IA
+- Actualités Informatique
+- Windows 10
+- Windows 11
+- Optimisation Gaming
+- Jeux
+- Benchmarks
+- Configurations Gaming
+- Forum
+- Communauté
+- Premium
+- Contact
+
+═══════════════════════════════
+
+OUTILS
+
+Créer :
+
+1. Simulateur FPS
+
+Choix :
+- CPU
+- GPU
+- RAM
+- Jeu
+- Résolution
+
+Résultat :
+- FPS Min
+- FPS Moyen
+- FPS Max
+
+2. Comparateur CPU
+
+3. Comparateur GPU
+
+4. Comparateur SSD
+
+5. Comparateur RAM
+
+6. Calculateur Bottleneck
+
+7. Calculateur Alimentation
+
+8. Analyseur PC
+
+9. Comparateur Configurations
+
+═══════════════════════════════
+
+OPTIMISATION GAMING
+
+Créer des guides complets pour :
+
+- Fortnite
+- Valorant
+- CS2
+- Warzone
+- Apex Legends
+- Minecraft
+- GTA V
+- Rocket League
+- League of Legends
+
+Pour chaque jeu :
+
+- Réglages compétitifs
+- Réglages qualité
+- Optimisation Windows
+- Optimisation réseau
+- Conseils FPS
+
+═══════════════════════════════
+
+ASSISTANT IA
+
+Créer :
+
+Yapas AI
+
+Fonctions :
+
+- Conseils hardware
+- Conseils gaming
+- Conseils Windows
+- Conseils upgrades PC
+- Détection de bottleneck
+- Conseils optimisation
+
+Interface conversationnelle moderne.
+
+═══════════════════════════════
+
+COMMUNAUTÉ
+
+Connexion Google obligatoire.
+
+Créer :
+
+- Commentaires
+- Réponses
+- Likes
+- Avis
+- Profils utilisateurs
+- Badges
+- Niveaux
+- Réputation
+
+═══════════════════════════════
+
+ABONNEMENTS
+
+Créer :
+
+Gratuit
+
+Premium
+
+VIP
+
+Paiement Stripe.
+
+Premium :
+
+- Contenu exclusif
+- Simulateurs avancés
+- Guides exclusifs
+- Expérience sans publicité
+
+VIP :
+
+- Toutes les fonctionnalités Premium
+- Accès anticipé
+- Assistant IA avancé
+- Badge VIP
+
+Créer une période d'essai Premium configurable.
+
+═══════════════════════════════
+
+MATÉRIEL
+
+Créer une base de données complète de composants.
+
+Marques principales :
+
+- NVIDIA
+- AMD
+- Intel
+- ASUS
+- MSI
+- Gigabyte
+- Corsair
+- Samsung
+- Crucial
+- Kingston
+- NZXT
+
+Afficher :
+
+- Spécifications
+- Benchmarks
+- Consommation
+- Températures
+
+Ajouter un bouton :
+
+"Acheter sur le site officiel"
+
+Chaque lien doit pointer vers le constructeur officiel.
+
+═══════════════════════════════
+
+MES RÉSEAUX
+
+Créer une page dédiée.
+
+Ajouter :
+
+TikTok :
+https://www.tiktok.com/@yapaswshhh_off
+
+Instagram :
+modifiable depuis l'administration
+
+LinkedIn :
+modifiable depuis l'administration
+
+GitHub :
+modifiable depuis l'administration
+
+Discord :
+modifiable depuis l'administration
+
+YouTube :
+modifiable depuis l'administration
+
+═══════════════════════════════
+
+ADMINISTRATION
+
+Créer un dashboard administrateur complet.
+
+Gestion :
+
+- Articles
+- Utilisateurs
+- Abonnements
+- Commentaires
+- Signalements
+- SEO
+- Publicités
+- Réseaux sociaux
+- Analytics
+
+═══════════════════════════════
+
+PERFORMANCES
+
+Objectifs :
+
+- Lighthouse supérieur à 95
+- Chargement rapide
+- Cache intelligent
+- Lazy Loading
+- Optimisation images
+- Core Web Vitals excellents
+
+═══════════════════════════════
+
+SÉCURITÉ
+
+Mettre en place :
+
+- Protection XSS
+- Protection CSRF
+- Rate Limiting
+- Validation stricte
+- Anti-spam
+- Anti-bot
+
+═══════════════════════════════
+
+QUALITÉ OBLIGATOIRE
+
+Avant toute livraison :
+
+- Vérifier tous les boutons
+- Vérifier tous les liens
+- Vérifier toutes les pages
+- Vérifier tous les formulaires
+- Vérifier toutes les APIs
+- Vérifier Google OAuth
+- Vérifier Stripe
+- Vérifier le responsive
+- Vérifier le SEO
+- Vérifier la sécurité
+
+Effectuer :
+
+- Tests unitaires
+- Tests d'intégration
+- Tests fonctionnels
+
+Corriger automatiquement les erreurs détectées.
+
+Aucun bouton factice.
+Aucune page cassée.
+Aucune fonctionnalité incomplète.
+
+
+══════════════════════════════════════════════════════════════
+
+MODE PRODUCTION PROFESSIONNEL OBLIGATOIRE
+
+Le projet ne doit jamais être considéré comme terminé après la simple génération du code.
+
+Avant toute livraison ou mise en production, effectuer une phase complète de :
+
+- Vérification
+- Validation
+- Tests
+- Sécurisation
+- Optimisation
+- Correction automatique
+
+Le projet doit être traité comme un produit professionnel destiné à être utilisé par des milliers d'utilisateurs réels.
+
+══════════════════════════════════════════════════════════════
+
+VÉRIFICATION COMPLÈTE DU PROJET
+
+Analyser et vérifier :
+
+- Toutes les pages
+- Tous les composants
+- Tous les boutons
+- Tous les formulaires
+- Tous les menus
+- Toutes les animations
+- Toutes les APIs
+- Toutes les bases de données
+- Tous les webhooks
+- Toutes les intégrations externes
+- Tous les systèmes Premium
+- Tous les systèmes VIP
+- Tous les systèmes de connexion
+- Tous les tableaux de bord
+- Tous les outils de calcul
+- Tous les simulateurs
+- Toutes les redirections
+- Tous les liens internes
+- Tous les liens externes
+
+══════════════════════════════════════════════════════════════
+
+VÉRIFICATION DES BOUTONS
+
+Chaque bouton doit :
+
+- Être visible
+- Être accessible
+- Être cliquable
+- Déclencher l'action attendue
+- Afficher les erreurs correctement
+- Gérer les cas inattendus
+
+Aucun bouton décoratif.
+
+Aucun bouton inactif.
+
+Aucun bouton sans action réelle.
+
+══════════════════════════════════════════════════════════════
+
+VÉRIFICATION DES FORMULAIRES
+
+Tester :
+
+- Connexion
+- Inscription
+- Commentaires
+- Contact
+- Paiements
+- Recherche
+- Paramètres utilisateur
+
+Tester :
+
+- Champs vides
+- Données invalides
+- Données malveillantes
+- Erreurs serveur
+
+Afficher des messages d'erreur clairs.
+
+══════════════════════════════════════════════════════════════
+
+AUTHENTIFICATION GOOGLE
+
+Tester :
+
+- Première connexion
+- Connexion existante
+- Déconnexion
+- Expiration session
+- Réinitialisation session
+
+Vérifier :
+
+- Gestion utilisateurs
+- Permissions
+- Création profil
+
+Aucune faille d'authentification.
+
+══════════════════════════════════════════════════════════════
+
+STRIPE ET PREMIUM
+
+Tester :
+
+- Achat Premium
+- Achat VIP
+- Annulation abonnement
+- Renouvellement
+- Facturation
+- Historique paiements
+
+Vérifier :
+
+- Attribution automatique des droits
+- Retrait automatique des droits si abonnement expiré
+
+Empêcher tout accès non autorisé.
+
+══════════════════════════════════════════════════════════════
+
+BASE DE DONNÉES
+
+Tester :
+
+- Création
+- Lecture
+- Mise à jour
+- Suppression
+
+Optimiser :
+
+- Requêtes
+- Index
+- Relations
+
+Éviter :
+
+- Doublons
+- Données corrompues
+- Fuites de données
+
+══════════════════════════════════════════════════════════════
+
+SÉCURITÉ AVANCÉE
+
+Mettre en place :
+
+- Protection XSS
+- Protection CSRF
+- Protection SQL Injection
+- Protection NoSQL Injection
+- Protection Clickjacking
+- Protection Session Hijacking
+- Protection SSRF
+- Protection RCE
+- Protection Brute Force
+- Protection Credential Stuffing
+- Protection Spam
+- Protection Bots
+
+Limiter :
+
+- Tentatives de connexion
+- Appels API abusifs
+- Requêtes excessives
+
+Mettre en place :
+
+- Rate Limiting
+- Validation stricte
+- Sanitisation des entrées
+
+══════════════════════════════════════════════════════════════
+
+SÉCURITÉ DES DONNÉES
+
+Ne jamais exposer :
+
+- Clés API
+- Secrets Stripe
+- Tokens OAuth
+- Données privées utilisateurs
+
+Stocker les secrets dans :
+
+- Variables d'environnement sécurisées
+
+Chiffrer les données sensibles.
+
+══════════════════════════════════════════════════════════════
+
+TESTS AUTOMATISÉS
+
+Créer :
+
+- Tests unitaires
+- Tests d'intégration
+- Tests fonctionnels
+- Tests E2E
+- Tests API
+- Tests sécurité
+
+Exécuter tous les tests automatiquement.
+
+══════════════════════════════════════════════════════════════
+
+TESTS RESPONSIVE
+
+Tester :
+
+- Mobile Android
+- Mobile iPhone
+- Tablettes
+- Ordinateurs portables
+- Écrans ultra larges
+
+Vérifier :
+
+- Menus
+- Boutons
+- Formulaires
+- Tableaux
+- Graphiques
+
+══════════════════════════════════════════════════════════════
+
+TESTS NAVIGATEURS
+
+Tester :
+
+- Chrome
+- Edge
+- Firefox
+- Safari
+
+Aucune fonctionnalité ne doit être cassée.
+
+══════════════════════════════════════════════════════════════
+
+PERFORMANCES
+
+Objectifs :
+
+- Lighthouse > 95
+- Temps de chargement minimal
+- Core Web Vitals excellents
+
+Optimiser :
+
+- Images
+- Scripts
+- APIs
+- Base de données
+- Cache
+
+Mettre en place :
+
+- Lazy Loading
+- Code Splitting
+- Caching intelligent
+
+══════════════════════════════════════════════════════════════
+
+SURVEILLANCE
+
+Configurer :
+
+- Logs applicatifs
+- Logs sécurité
+- Monitoring erreurs
+- Monitoring performances
+
+Créer des alertes automatiques.
+
+══════════════════════════════════════════════════════════════
+
+ACCESSIBILITÉ
+
+Respecter :
+
+- WCAG
+- Navigation clavier
+- Lecteurs d'écran
+
+Tester l'ensemble du site.
+
+══════════════════════════════════════════════════════════════
+
+RAPPORT FINAL OBLIGATOIRE
+
+Avant validation :
+
+Générer un rapport complet contenant :
+
+- Bugs détectés
+- Bugs corrigés
+- Tests effectués
+- Résultats obtenus
+- Vulnérabilités détectées
+- Vulnérabilités corrigées
+- Score SEO
+- Score Performance
+- Score Accessibilité
+- Score Sécurité
+
+══════════════════════════════════════════════════════════════
+
+CONDITION DE LIVRAISON
+
+Le projet ne doit jamais être considéré comme terminé si :
+
+- Un bouton ne fonctionne pas
+- Une page est cassée
+- Une API échoue
+- Une faille de sécurité existe
+- Un paiement ne fonctionne pas
+- Une connexion Google échoue
+- Une fonctionnalité est incomplète
+- Une erreur critique est détectée
+
+Le projet ne peut être validé que lorsque :
+
+- Toutes les fonctionnalités fonctionnent.
+- Tous les tests sont réussis.
+- Toutes les vulnérabilités critiques sont corrigées.
+- Toutes les pages sont accessibles.
+- Toutes les intégrations sont opérationnelles.
+- Le site est stable, sécurisé et prêt pour la production.
+
+══════════════════════════════════════════════════════════════
+
+MODE PRODUCTION PROFESSIONNEL OBLIGATOIRE
+
+Le projet ne doit jamais être considéré comme terminé après la simple génération du code.
+
+Avant toute livraison ou mise en production, effectuer une phase complète de :
+
+- Vérification
+- Validation
+- Tests
+- Sécurisation
+- Optimisation
+- Correction automatique
+
+Le projet doit être traité comme un produit professionnel destiné à être utilisé par des milliers d'utilisateurs réels.
+
+══════════════════════════════════════════════════════════════
+
+VÉRIFICATION COMPLÈTE DU PROJET
+
+Analyser et vérifier :
+
+- Toutes les pages
+- Tous les composants
+- Tous les boutons
+- Tous les formulaires
+- Tous les menus
+- Toutes les animations
+- Toutes les APIs
+- Toutes les bases de données
+- Tous les webhooks
+- Toutes les intégrations externes
+- Tous les systèmes Premium
+- Tous les systèmes VIP
+- Tous les systèmes de connexion
+- Tous les tableaux de bord
+- Tous les outils de calcul
+- Tous les simulateurs
+- Toutes les redirections
+- Tous les liens internes
+- Tous les liens externes
+
+══════════════════════════════════════════════════════════════
+
+VÉRIFICATION DES BOUTONS
+
+Chaque bouton doit :
+
+- Être visible
+- Être accessible
+- Être cliquable
+- Déclencher l'action attendue
+- Afficher les erreurs correctement
+- Gérer les cas inattendus
+
+Aucun bouton décoratif.
+
+Aucun bouton inactif.
+
+Aucun bouton sans action réelle.
+
+══════════════════════════════════════════════════════════════
+
+VÉRIFICATION DES FORMULAIRES
+
+Tester :
+
+- Connexion
+- Inscription
+- Commentaires
+- Contact
+- Paiements
+- Recherche
+- Paramètres utilisateur
+
+Tester :
+
+- Champs vides
+- Données invalides
+- Données malveillantes
+- Erreurs serveur
+
+Afficher des messages d'erreur clairs.
+
+══════════════════════════════════════════════════════════════
+
+AUTHENTIFICATION GOOGLE
+
+Tester :
+
+- Première connexion
+- Connexion existante
+- Déconnexion
+- Expiration session
+- Réinitialisation session
+
+Vérifier :
+
+- Gestion utilisateurs
+- Permissions
+- Création profil
+
+Aucune faille d'authentification.
+
+══════════════════════════════════════════════════════════════
+
+STRIPE ET PREMIUM
+
+Tester :
+
+- Achat Premium
+- Achat VIP
+- Annulation abonnement
+- Renouvellement
+- Facturation
+- Historique paiements
+
+Vérifier :
+
+- Attribution automatique des droits
+- Retrait automatique des droits si abonnement expiré
+
+Empêcher tout accès non autorisé.
+
+══════════════════════════════════════════════════════════════
+
+BASE DE DONNÉES
+
+Tester :
+
+- Création
+- Lecture
+- Mise à jour
+- Suppression
+
+Optimiser :
+
+- Requêtes
+- Index
+- Relations
+
+Éviter :
+
+- Doublons
+- Données corrompues
+- Fuites de données
+
+══════════════════════════════════════════════════════════════
+
+SÉCURITÉ AVANCÉE
+
+Mettre en place :
+
+- Protection XSS
+- Protection CSRF
+- Protection SQL Injection
+- Protection NoSQL Injection
+- Protection Clickjacking
+- Protection Session Hijacking
+- Protection SSRF
+- Protection RCE
+- Protection Brute Force
+- Protection Credential Stuffing
+- Protection Spam
+- Protection Bots
+
+Limiter :
+
+- Tentatives de connexion
+- Appels API abusifs
+- Requêtes excessives
+
+Mettre en place :
+
+- Rate Limiting
+- Validation stricte
+- Sanitisation des entrées
+
+══════════════════════════════════════════════════════════════
+
+SÉCURITÉ DES DONNÉES
+
+Ne jamais exposer :
+
+- Clés API
+- Secrets Stripe
+- Tokens OAuth
+- Données privées utilisateurs
+
+Stocker les secrets dans :
+
+- Variables d'environnement sécurisées
+
+Chiffrer les données sensibles.
+
+══════════════════════════════════════════════════════════════
+
+TESTS AUTOMATISÉS
+
+Créer :
+
+- Tests unitaires
+- Tests d'intégration
+- Tests fonctionnels
+- Tests E2E
+- Tests API
+- Tests sécurité
+
+Exécuter tous les tests automatiquement.
+
+══════════════════════════════════════════════════════════════
+
+TESTS RESPONSIVE
+
+Tester :
+
+- Mobile Android
+- Mobile iPhone
+- Tablettes
+- Ordinateurs portables
+- Écrans ultra larges
+
+Vérifier :
+
+- Menus
+- Boutons
+- Formulaires
+- Tableaux
+- Graphiques
+
+══════════════════════════════════════════════════════════════
+
+TESTS NAVIGATEURS
+
+Tester :
+
+- Chrome
+- Edge
+- Firefox
+- Safari
+
+Aucune fonctionnalité ne doit être cassée.
+
+══════════════════════════════════════════════════════════════
+
+PERFORMANCES
+
+Objectifs :
+
+- Lighthouse > 95
+- Temps de chargement minimal
+- Core Web Vitals excellents
+
+Optimiser :
+
+- Images
+- Scripts
+- APIs
+- Base de données
+- Cache
+
+Mettre en place :
+
+- Lazy Loading
+- Code Splitting
+- Caching intelligent
+
+══════════════════════════════════════════════════════════════
+
+SURVEILLANCE
+
+Configurer :
+
+- Logs applicatifs
+- Logs sécurité
+- Monitoring erreurs
+- Monitoring performances
+
+Créer des alertes automatiques.
+
+══════════════════════════════════════════════════════════════
+
+ACCESSIBILITÉ
+
+Respecter :
+
+- WCAG
+- Navigation clavier
+- Lecteurs d'écran
+
+Tester l'ensemble du site.
+
+══════════════════════════════════════════════════════════════
+
+RAPPORT FINAL OBLIGATOIRE
+
+Avant validation :
+
+Générer un rapport complet contenant :
+
+- Bugs détectés
+- Bugs corrigés
+- Tests effectués
+- Résultats obtenus
+- Vulnérabilités détectées
+- Vulnérabilités corrigées
+- Score SEO
+- Score Performance
+- Score Accessibilité
+- Score Sécurité
+
+══════════════════════════════════════════════════════════════
+
+CONDITION DE LIVRAISON
+
+Le projet ne doit jamais être considéré comme terminé si :
+
+- Un bouton ne fonctionne pas
+- Une page est cassée
+- Une API échoue
+- Une faille de sécurité existe
+- Un paiement ne fonctionne pas
+- Une connexion Google échoue
+- Une fonctionnalité est incomplète
+- Une erreur critique est détectée
+
+Le projet ne peut être validé que lorsque :
+
+- Toutes les fonctionnalités fonctionnent.
+- Tous les tests sont réussis.
+- Toutes les vulnérabilités critiques sont corrigées.
+- Toutes les pages sont accessibles.
+- Toutes les intégrations sont opérationnelles.
+- Le site est stable, sécurisé et prêt pour la production.

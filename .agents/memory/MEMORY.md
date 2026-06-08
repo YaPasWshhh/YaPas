@@ -1,0 +1,3 @@
+- [DB lib rebuild](db-lib-rebuild.md) — after DB schema changes, run `pnpm run typecheck:libs` BEFORE artifact typecheck or imports will fail with "has no exported member"
+- [Express return pattern](express-return-pattern.md) — replace `return res.status(x).json(...)` with `res.status(x).json(...); return;` for TypeScript strict "not all code paths return a value"
+- [queryClient singleton](queryclient-singleton.md) — always export queryClient from `src/lib/queryClient.ts` so pages can import it; never define it inline in App.tsx

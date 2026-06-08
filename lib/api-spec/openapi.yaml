@@ -1,22 +1,41 @@
 openapi: 3.1.0
 info:
-  # Do not change the title, if the title changes, the import paths will be broken
   title: Api
   version: 0.1.0
-  description: API specification
+  description: Yapas Gaming Hub API
 servers:
   - url: /api
     description: Base API path
 tags:
   - name: health
     description: Health operations
+  - name: articles
+    description: News articles
+  - name: hardware
+    description: Hardware components
+  - name: tools
+    description: Gaming tools (FPS simulator, comparators)
+  - name: games
+    description: Games and optimization guides
+  - name: comments
+    description: Comments and community
+  - name: users
+    description: User profiles
+  - name: subscriptions
+    description: Premium subscriptions
+  - name: configurations
+    description: PC gaming configurations
+  - name: benchmarks
+    description: Benchmark results
+  - name: stats
+    description: Dashboard statistics
+
 paths:
   /healthz:
     get:
       operationId: healthCheck
       tags: [health]
       summary: Health check
-      description: Returns server health status
       responses:
         "200":
           description: Healthy
@@ -24,6 +43,620 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/HealthStatus"
+
+  # ─── Articles ───────────────────────────────────────────────────────────────
+  /articles:
+    get:
+      operationId: listArticles
+      tags: [articles]
+      summary: List articles with filters
+      parameters:
+        - name: category
+          in: query
+          schema:
+            type: string
+        - name: priority
+          in: query
+          schema:
+            type: string
+        - name: limit
+          in: query
+          schema:
+            type: integer
+        - name: offset
+          in: query
+          schema:
+            type: integer
+        - name: search
+          in: query
+          schema:
+            type: string
+      responses:
+        "200":
+          description: List of articles
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Article"
+    post:
+      operationId: createArticle
+      tags: [articles]
+      summary: Create article (admin)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ArticleInput"
+      responses:
+        "201":
+          description: Created
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Article"
+
+  /articles/featured:
+    get:
+      operationId: getFeaturedArticles
+      tags: [articles]
+      summary: Get featured and trending articles for hero section
+      responses:
+        "200":
+          description: Featured articles
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Article"
+
+  /articles/breaking:
+    get:
+      operationId: getBreakingNews
+      tags: [articles]
+      summary: Get breaking/urgent news
+      responses:
+        "200":
+          description: Breaking news
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Article"
+
+  /articles/stats:
+    get:
+      operationId: getArticleStats
+      tags: [articles]
+      summary: Get article counts by category
+      responses:
+        "200":
+          description: Stats
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ArticleStats"
+
+  /articles/{id}:
+    get:
+      operationId: getArticle
+      tags: [articles]
+      summary: Get single article
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: Article
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Article"
+        "404":
+          description: Not found
+    patch:
+      operationId: updateArticle
+      tags: [articles]
+      summary: Update article (admin)
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ArticleUpdate"
+      responses:
+        "200":
+          description: Updated
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Article"
+    delete:
+      operationId: deleteArticle
+      tags: [articles]
+      summary: Delete article (admin)
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        "204":
+          description: Deleted
+
+  /articles/{id}/like:
+    post:
+      operationId: likeArticle
+      tags: [articles]
+      summary: Like an article
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: Liked
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/LikeResult"
+
+  # ─── Hardware ────────────────────────────────────────────────────────────────
+  /hardware:
+    get:
+      operationId: listHardware
+      tags: [hardware]
+      summary: List hardware components
+      parameters:
+        - name: type
+          in: query
+          schema:
+            type: string
+        - name: brand
+          in: query
+          schema:
+            type: string
+        - name: limit
+          in: query
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: Hardware list
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Hardware"
+
+  /hardware/{id}:
+    get:
+      operationId: getHardware
+      tags: [hardware]
+      summary: Get single hardware component
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: Hardware
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Hardware"
+
+  /hardware/compare:
+    post:
+      operationId: compareHardware
+      tags: [hardware]
+      summary: Compare hardware components side by side
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/HardwareCompareInput"
+      responses:
+        "200":
+          description: Comparison result
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/HardwareCompareResult"
+
+  # ─── Tools ───────────────────────────────────────────────────────────────────
+  /tools/fps-simulate:
+    post:
+      operationId: simulateFps
+      tags: [tools]
+      summary: Simulate FPS for a game configuration
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/FpsSimulateInput"
+      responses:
+        "200":
+          description: FPS result
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/FpsResult"
+
+  /tools/bottleneck:
+    post:
+      operationId: calculateBottleneck
+      tags: [tools]
+      summary: Calculate CPU/GPU bottleneck percentage
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/BottleneckInput"
+      responses:
+        "200":
+          description: Bottleneck result
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/BottleneckResult"
+
+  /tools/psu-calculator:
+    post:
+      operationId: calculatePsu
+      tags: [tools]
+      summary: Calculate power supply needs
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/PsuInput"
+      responses:
+        "200":
+          description: PSU result
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/PsuResult"
+
+  # ─── Games ───────────────────────────────────────────────────────────────────
+  /games:
+    get:
+      operationId: listGames
+      tags: [games]
+      summary: List games with optimization guides
+      responses:
+        "200":
+          description: Games list
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Game"
+
+  /games/{slug}:
+    get:
+      operationId: getGame
+      tags: [games]
+      summary: Get game with full optimization guide
+      parameters:
+        - name: slug
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Game
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Game"
+
+  # ─── Comments ────────────────────────────────────────────────────────────────
+  /articles/{id}/comments:
+    get:
+      operationId: listComments
+      tags: [comments]
+      summary: List comments on an article
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: Comments
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Comment"
+    post:
+      operationId: createComment
+      tags: [comments]
+      summary: Post a comment
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/CommentInput"
+      responses:
+        "201":
+          description: Created
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Comment"
+
+  /comments/{id}/like:
+    post:
+      operationId: likeComment
+      tags: [comments]
+      summary: Like a comment
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: Liked
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/LikeResult"
+
+  /comments/{id}:
+    delete:
+      operationId: deleteComment
+      tags: [comments]
+      summary: Delete a comment
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        "204":
+          description: Deleted
+
+  # ─── Users ───────────────────────────────────────────────────────────────────
+  /users/me:
+    get:
+      operationId: getMe
+      tags: [users]
+      summary: Get current user profile
+      responses:
+        "200":
+          description: User profile
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/UserProfile"
+    patch:
+      operationId: updateMe
+      tags: [users]
+      summary: Update current user profile
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/UserUpdate"
+      responses:
+        "200":
+          description: Updated
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/UserProfile"
+
+  /users/me/sync:
+    post:
+      operationId: syncUser
+      tags: [users]
+      summary: Sync Clerk user into DB on first sign-in
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/UserSyncInput"
+      responses:
+        "200":
+          description: Synced
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/UserProfile"
+
+  /users/leaderboard:
+    get:
+      operationId: getLeaderboard
+      tags: [users]
+      summary: Get top users by reputation
+      responses:
+        "200":
+          description: Leaderboard
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/UserProfile"
+
+  # ─── Subscriptions ───────────────────────────────────────────────────────────
+  /subscriptions/plans:
+    get:
+      operationId: getSubscriptionPlans
+      tags: [subscriptions]
+      summary: Get available subscription plans with pricing
+      responses:
+        "200":
+          description: Plans
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/SubscriptionPlan"
+
+  /subscriptions/checkout:
+    post:
+      operationId: createCheckoutSession
+      tags: [subscriptions]
+      summary: Create Stripe checkout session
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/CheckoutInput"
+      responses:
+        "200":
+          description: Checkout session
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/CheckoutSession"
+
+  /subscriptions/portal:
+    post:
+      operationId: createPortalSession
+      tags: [subscriptions]
+      summary: Create Stripe customer portal session
+      responses:
+        "200":
+          description: Portal session
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/PortalSession"
+
+  /subscriptions/webhook:
+    post:
+      operationId: stripeWebhook
+      tags: [subscriptions]
+      summary: Handle Stripe webhook events
+      responses:
+        "200":
+          description: Received
+
+  # ─── Configurations ──────────────────────────────────────────────────────────
+  /configurations:
+    get:
+      operationId: listConfigurations
+      tags: [configurations]
+      summary: List recommended PC gaming configurations
+      parameters:
+        - name: budget
+          in: query
+          schema:
+            type: string
+        - name: use_case
+          in: query
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Configurations
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Configuration"
+
+  /configurations/{id}:
+    get:
+      operationId: getConfiguration
+      tags: [configurations]
+      summary: Get single configuration
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: Configuration
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Configuration"
+
+  # ─── Benchmarks ──────────────────────────────────────────────────────────────
+  /benchmarks:
+    get:
+      operationId: listBenchmarks
+      tags: [benchmarks]
+      summary: List benchmarks
+      parameters:
+        - name: hardware_type
+          in: query
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Benchmarks
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Benchmark"
+
+  # ─── Stats / Dashboard ───────────────────────────────────────────────────────
+  /stats/platform:
+    get:
+      operationId: getPlatformStats
+      tags: [stats]
+      summary: Get platform-wide stats (articles, users, subscribers)
+      responses:
+        "200":
+          description: Platform stats
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/PlatformStats"
+
 components:
   schemas:
     HealthStatus:
@@ -31,6 +664,491 @@ components:
       properties:
         status:
           type: string
-      required:
-        - status
+      required: [status]
 
+    # ─── Article ───────────────────────────────────────────────────────────────
+    Article:
+      type: object
+      required: [id, title, slug, summary, category, priority, isPremium, viewCount, likeCount, createdAt]
+      properties:
+        id:
+          type: integer
+        title:
+          type: string
+        slug:
+          type: string
+        summary:
+          type: string
+        content:
+          type: ["string", "null"]
+        imageUrl:
+          type: ["string", "null"]
+        category:
+          type: string
+        tags:
+          type: array
+          items:
+            type: string
+        priority:
+          type: string
+        isPremium:
+          type: boolean
+        viewCount:
+          type: integer
+        likeCount:
+          type: integer
+        authorName:
+          type: ["string", "null"]
+        sourceUrl:
+          type: ["string", "null"]
+        createdAt:
+          type: string
+        updatedAt:
+          type: ["string", "null"]
+
+    ArticleInput:
+      type: object
+      required: [title, summary, category]
+      properties:
+        title:
+          type: string
+        slug:
+          type: string
+        summary:
+          type: string
+        content:
+          type: string
+        imageUrl:
+          type: string
+        category:
+          type: string
+        tags:
+          type: array
+          items:
+            type: string
+        priority:
+          type: string
+        isPremium:
+          type: boolean
+        authorName:
+          type: string
+        sourceUrl:
+          type: string
+
+    ArticleUpdate:
+      type: object
+      properties:
+        title:
+          type: string
+        summary:
+          type: string
+        content:
+          type: string
+        imageUrl:
+          type: string
+        category:
+          type: string
+        tags:
+          type: array
+          items:
+            type: string
+        priority:
+          type: string
+        isPremium:
+          type: boolean
+
+    ArticleStats:
+      type: object
+      required: [total, byCategory]
+      properties:
+        total:
+          type: integer
+        byCategory:
+          type: array
+          items:
+            type: object
+            required: [category, count]
+            properties:
+              category:
+                type: string
+              count:
+                type: integer
+
+    LikeResult:
+      type: object
+      required: [likes]
+      properties:
+        likes:
+          type: integer
+
+    # ─── Hardware ─────────────────────────────────────────────────────────────
+    Hardware:
+      type: object
+      required: [id, name, brand, type, specs, score]
+      properties:
+        id:
+          type: integer
+        name:
+          type: string
+        brand:
+          type: string
+        type:
+          type: string
+        tdp:
+          type: ["integer", "null"]
+        price:
+          type: ["number", "null"]
+        imageUrl:
+          type: ["string", "null"]
+        specs:
+          type: object
+        score:
+          type: integer
+        releaseYear:
+          type: ["integer", "null"]
+
+    HardwareCompareInput:
+      type: object
+      required: [ids]
+      properties:
+        ids:
+          type: array
+          items:
+            type: integer
+
+    HardwareCompareResult:
+      type: object
+      required: [items]
+      properties:
+        items:
+          type: array
+          items:
+            $ref: "#/components/schemas/Hardware"
+
+    # ─── Tools ────────────────────────────────────────────────────────────────
+    FpsSimulateInput:
+      type: object
+      required: [cpuId, gpuId, gameSlug, resolution, quality]
+      properties:
+        cpuId:
+          type: integer
+        gpuId:
+          type: integer
+        ramGb:
+          type: integer
+        gameSlug:
+          type: string
+        resolution:
+          type: string
+        quality:
+          type: string
+
+    FpsResult:
+      type: object
+      required: [fpsMin, fpsMean, fpsMax, resolution, quality, gameSlug]
+      properties:
+        fpsMin:
+          type: integer
+        fpsMean:
+          type: integer
+        fpsMax:
+          type: integer
+        resolution:
+          type: string
+        quality:
+          type: string
+        gameSlug:
+          type: string
+        notes:
+          type: ["string", "null"]
+
+    BottleneckInput:
+      type: object
+      required: [cpuId, gpuId, resolution]
+      properties:
+        cpuId:
+          type: integer
+        gpuId:
+          type: integer
+        resolution:
+          type: string
+
+    BottleneckResult:
+      type: object
+      required: [cpuBottleneck, gpuBottleneck, recommendation]
+      properties:
+        cpuBottleneck:
+          type: integer
+        gpuBottleneck:
+          type: integer
+        recommendation:
+          type: string
+
+    PsuInput:
+      type: object
+      required: [cpuId, gpuId]
+      properties:
+        cpuId:
+          type: integer
+        gpuId:
+          type: integer
+        extraComponents:
+          type: integer
+
+    PsuResult:
+      type: object
+      required: [recommendedWatts, minimumWatts]
+      properties:
+        recommendedWatts:
+          type: integer
+        minimumWatts:
+          type: integer
+        notes:
+          type: ["string", "null"]
+
+    # ─── Games ────────────────────────────────────────────────────────────────
+    Game:
+      type: object
+      required: [id, name, slug, genre, imageUrl]
+      properties:
+        id:
+          type: integer
+        name:
+          type: string
+        slug:
+          type: string
+        genre:
+          type: string
+        imageUrl:
+          type: ["string", "null"]
+        minFps:
+          type: ["integer", "null"]
+        targetFps:
+          type: ["integer", "null"]
+        competitiveSettings:
+          type: ["object", "null"]
+        qualitySettings:
+          type: ["object", "null"]
+        windowsOptimizations:
+          type: array
+          items:
+            type: string
+        networkOptimizations:
+          type: array
+          items:
+            type: string
+        description:
+          type: ["string", "null"]
+
+    # ─── Comments ─────────────────────────────────────────────────────────────
+    Comment:
+      type: object
+      required: [id, content, authorName, likeCount, createdAt]
+      properties:
+        id:
+          type: integer
+        content:
+          type: string
+        authorName:
+          type: string
+        authorAvatar:
+          type: ["string", "null"]
+        authorRole:
+          type: string
+        likeCount:
+          type: integer
+        parentId:
+          type: ["integer", "null"]
+        replies:
+          type: array
+          items:
+            $ref: "#/components/schemas/Comment"
+        createdAt:
+          type: string
+
+    CommentInput:
+      type: object
+      required: [content]
+      properties:
+        content:
+          type: string
+        parentId:
+          type: integer
+
+    # ─── Users ────────────────────────────────────────────────────────────────
+    UserProfile:
+      type: object
+      required: [id, clerkId, username, role, tier, reputation, level, createdAt]
+      properties:
+        id:
+          type: integer
+        clerkId:
+          type: string
+        username:
+          type: string
+        email:
+          type: ["string", "null"]
+        avatarUrl:
+          type: ["string", "null"]
+        role:
+          type: string
+        tier:
+          type: string
+        reputation:
+          type: integer
+        level:
+          type: integer
+        badges:
+          type: array
+          items:
+            type: string
+        bio:
+          type: ["string", "null"]
+        subscriptionExpiresAt:
+          type: ["string", "null"]
+        createdAt:
+          type: string
+
+    UserUpdate:
+      type: object
+      properties:
+        username:
+          type: string
+        bio:
+          type: string
+        avatarUrl:
+          type: string
+
+    UserSyncInput:
+      type: object
+      required: [clerkId, username]
+      properties:
+        clerkId:
+          type: string
+        username:
+          type: string
+        email:
+          type: string
+        avatarUrl:
+          type: string
+
+    # ─── Subscriptions ────────────────────────────────────────────────────────
+    SubscriptionPlan:
+      type: object
+      required: [id, name, tier, priceMonthly, features]
+      properties:
+        id:
+          type: string
+        name:
+          type: string
+        tier:
+          type: string
+        priceMonthly:
+          type: number
+        priceYearly:
+          type: ["number", "null"]
+        features:
+          type: array
+          items:
+            type: string
+        stripePriceId:
+          type: ["string", "null"]
+
+    CheckoutInput:
+      type: object
+      required: [planId]
+      properties:
+        planId:
+          type: string
+
+    CheckoutSession:
+      type: object
+      required: [url]
+      properties:
+        url:
+          type: string
+
+    PortalSession:
+      type: object
+      required: [url]
+      properties:
+        url:
+          type: string
+
+    # ─── Configurations ───────────────────────────────────────────────────────
+    Configuration:
+      type: object
+      required: [id, name, budget, useCase, totalPrice, components]
+      properties:
+        id:
+          type: integer
+        name:
+          type: string
+        budget:
+          type: string
+        useCase:
+          type: string
+        totalPrice:
+          type: number
+        targetFps:
+          type: ["integer", "null"]
+        resolution:
+          type: ["string", "null"]
+        imageUrl:
+          type: ["string", "null"]
+        components:
+          type: array
+          items:
+            type: object
+            required: [type, name, price]
+            properties:
+              type:
+                type: string
+              name:
+                type: string
+              price:
+                type: number
+
+    # ─── Benchmarks ───────────────────────────────────────────────────────────
+    Benchmark:
+      type: object
+      required: [id, hardwareName, hardwareType, gameSlug, resolution, avgFps, createdAt]
+      properties:
+        id:
+          type: integer
+        hardwareName:
+          type: string
+        hardwareType:
+          type: string
+        gameSlug:
+          type: string
+        resolution:
+          type: string
+        avgFps:
+          type: integer
+        minFps:
+          type: ["integer", "null"]
+        maxFps:
+          type: ["integer", "null"]
+        settings:
+          type: ["string", "null"]
+        createdAt:
+          type: string
+
+    # ─── Stats ────────────────────────────────────────────────────────────────
+    PlatformStats:
+      type: object
+      required: [totalArticles, totalUsers, premiumUsers, vipUsers, totalComments]
+      properties:
+        totalArticles:
+          type: integer
+        totalUsers:
+          type: integer
+        premiumUsers:
+          type: integer
+        vipUsers:
+          type: integer
+        totalComments:
+          type: integer
+        articlesThisWeek:
+          type: integer
